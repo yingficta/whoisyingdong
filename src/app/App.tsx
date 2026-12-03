@@ -9,6 +9,7 @@ import fictaFirstStory from "../imports/ficta-first-story.png";
 import myGarden from "../imports/my-garden.svg";
 import myGardenDemo from "../imports/my-garden-demo.mp4";
 import mapOfVerbs from "../imports/map-of-verbs.png";
+import mapOfVerbsDemo from "../imports/map-of-verbs-demo.mp4";
 import snap3 from "../imports/snap-3.png";
 import snap4 from "../imports/snap-4.png";
 import snap5 from "../imports/snap-5.png";
@@ -104,7 +105,7 @@ const PROJECT_SECTIONS: { id: string; heading: string; subheading: string; items
     heading: "Create",
     subheading: "Prototypes and apps.",
     items: [
-      { image: mapOfVerbs, title: "Map of Verbs", description: "3,400+ verbs mapped by meaning — pick a plain verb and find the stronger, quieter, sillier options around it", date: "Nov. 19, 2026", type: "Prototype", url: "https://mapofverb.ficta.ai/", largeThumbnail: true },
+      { image: mapOfVerbs, video: mapOfVerbsDemo, title: "Map of Verbs", description: "3,400+ verbs mapped by meaning — pick a plain verb and find the stronger, quieter, sillier options around it", date: "Nov. 19, 2026", type: "Prototype", url: "https://mapofverb.ficta.ai/", largeThumbnail: true },
       { image: myGarden, video: myGardenDemo, title: "My Garden in 3D", description: "An interactive prototype for mapping plants, light, and change across a garden bed", date: "Nov. 18, 2026", type: "Prototype", url: "https://mygarden.ficta.ai/", largeThumbnail: true },
       { image: fictaFirstStory, title: "Ficta", description: "2.6.0 for iOS — children co-create stories with AI through playful word games", date: "Oct. 9, 2026", type: "iOS", url: "https://ficta.ai", largeThumbnail: true },
     ],
