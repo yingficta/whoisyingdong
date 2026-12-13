@@ -159,6 +159,28 @@ function SnapPreview({ onShowMore }: { onShowMore: () => void }) {
   );
 }
 
+function AboutBio() {
+  return (
+    <>
+      I'm building two things right now.{" "}
+      <a href="https://mygarden.ficta.ai/" className="underline underline-offset-[3px] focus-visible:outline-2 focus-visible:outline-offset-2">
+        MyGarden
+      </a>{" "}
+      turns videos from your phone into 3D models of your garden.{" "}
+      <a href="https://ficta.ai/" className="underline underline-offset-[3px] focus-visible:outline-2 focus-visible:outline-offset-2">
+        Ficta
+      </a>{" "}
+      uses word games to make writing fun for kids.
+      <br /><br />
+      I'm good at moving projects forward. When things are messy and it's hard to know where to start, I find a way through.
+      <br /><br />
+      Before this, I was a PM at Superpedestrian and TripAdvisor, and a data scientist at Twitter.
+      <br /><br />
+      Outside of work, I build community. I write a newsletter for families new to the city. I've also run five marathons and been to six continents.
+    </>
+  );
+}
+
 export default function App() {
   const [activeSection, setActiveSection] = useState("About");
   const [menuOpen, setMenuOpen] = useState(false);
@@ -297,13 +319,7 @@ export default function App() {
                 <h1 className="mb-6" style={{ fontSize: "16px", fontWeight: 400, lineHeight: 1.65, color: "#3a3a3a" }}>
                   Hi, I'm Ying Dong.
                   <br /><br />
-                  Building things is fun. It’s a process of figuring things out. I build a draft, change what doesn’t work, and come back tomorrow to make it better. After a thousand attempts, it’s something I can publish.
-                  <br /><br />
-                  Right now: 3D models with MapAnything. And in Ficta, I’m testing which words and sentences make writing fun for kids.
-                  <br /><br />
-                  Before this: PM at Superpedestrian and TripAdvisor. Data scientist at Twitter.
-                  <br /><br />
-                  I’ve run five marathons and visited six continents.
+                  <AboutBio />
                 </h1>
                 <p style={{ fontSize: "0.875rem", opacity: 0.55, lineHeight: 1.8 }}>
                   Reach out at{" "}
@@ -503,13 +519,7 @@ export default function App() {
             <h1 className="mb-6" style={{ fontSize: "16px", fontWeight: 400, lineHeight: 1.65, color: "#3a3a3a" }}>
               Hi, I'm Ying Dong.
               <br /><br />
-              Building things is fun. It’s a process of figuring things out. I build a draft, change what doesn’t work, and come back tomorrow to make it better. After a thousand attempts, it’s something I can publish.
-              <br /><br />
-              Right now: 3D models with MapAnything. And in Ficta, I’m testing which words and sentences make writing fun for kids.
-              <br /><br />
-              I’m not a fast writer. But the desire to tell stories wins. So I started a newsletter for families new to the city.
-              <br /><br />
-              Before this: PM at Superpedestrian and TripAdvisor. Data scientist at Twitter.
+              <AboutBio />
             </h1>
             <p style={{ fontSize: "0.875rem", opacity: 0.55, lineHeight: 1.8 }}>
               Reach out at{" "}
