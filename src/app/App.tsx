@@ -162,21 +162,21 @@ function SnapPreview({ onShowMore }: { onShowMore: () => void }) {
 function AboutBio() {
   return (
     <>
-      I'm building two things right now.{" "}
+      Building things is fun. These days, I'm building two applications.{" "}
       <a href="https://mygarden.ficta.ai/" className="underline underline-offset-[3px] focus-visible:outline-2 focus-visible:outline-offset-2">
         MyGarden
       </a>{" "}
-      turns videos from your phone into 3D models of your garden.{" "}
+      turns videos taken on your phone into 3D models of your garden.{" "}
       <a href="https://ficta.ai/" className="underline underline-offset-[3px] focus-visible:outline-2 focus-visible:outline-offset-2">
         Ficta
       </a>{" "}
       uses word games to make writing fun for kids.
       <br /><br />
-      I'm good at moving projects forward. When things are messy and it's hard to know where to start, I find a way through.
+      Years of delivering projects and being a parent have made me good at moving things forward when things get messy and the path isn't clear. I figure out where to start, find a way through, and keep going.
       <br /><br />
       Before this, I was a PM at Superpedestrian and TripAdvisor, and a data scientist at Twitter.
       <br /><br />
-      Outside of work, I build community. I write a newsletter for families new to the city. I've also run five marathons and been to six continents.
+      Outside of work, I enjoy building communities. My most recent launch was a newsletter for families new to the city. I've also run five marathons and traveled to six continents.
     </>
   );
 }
