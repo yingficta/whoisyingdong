@@ -5,6 +5,8 @@ import cooking1 from "../imports/snap-hotpot.png";
 import cooking2 from "../imports/snap-glazing.png";
 import newsletterTrickOrTreating from "../imports/newsletter-trick-or-treating.png";
 import substackImprovisedWriting from "../imports/substack-improvised-writing.jpeg";
+import substackIsOpusANerd from "../imports/substack-is-opus-a-nerd.png";
+import substackIsOpusANerdGif from "../imports/substack-is-opus-a-nerd.gif";
 import fictaFirstStory from "../imports/ficta-first-story.png";
 import myGarden from "../imports/my-garden.svg";
 import myGardenDemo from "../imports/my-garden-demo.mp4";
@@ -115,6 +117,7 @@ const PROJECT_SECTIONS: { id: string; heading: string; subheading: string; items
     heading: "Write",
     subheading: "Essays and newsletters.",
     items: [
+      { image: substackIsOpusANerd, animatedImage: substackIsOpusANerdGif, title: "Is Opus a nerd?", description: "I tested Opus 5.5, Fable 5.2 and Astra 6.3 on short, improvised writing.", date: "Dec. 17, 2026", type: "Substack", url: "https://yingd.substack.com/p/is-opus-a-nerd?r=viy&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true", largeThumbnail: true },
       { image: newsletterTrickOrTreating, title: "Trick-or-Treating.", description: "A newsletter for new families in Cambridge", date: "Oct. 26, 2026", type: "Newsletter", url: "https://notes-from-five-friends.beehiiv.com/p/trick-or-treating", largeThumbnail: true },
       { image: substackImprovisedWriting, title: "What makes short improvised writing good?", description: "Writing on parenting, technology, and building things that matter", date: "Oct. 20, 2026", type: "Substack", url: "https://yingd.substack.com/p/what-makes-short-improvised-writing?r=viy", largeThumbnail: true },
     ],
@@ -126,6 +129,17 @@ const PROJECT_SECTIONS: { id: string; heading: string; subheading: string; items
     items: [],
   },
 ];
+
+function ProjectImage({ image, animatedImage }: { image: string; animatedImage?: string }) {
+  const [animationFailed, setAnimationFailed] = useState(false);
+
+  return (
+    <picture>
+      {animatedImage && !animationFailed && <source media="(prefers-reduced-motion: no-preference)" srcSet={animatedImage} />}
+      <img src={image} alt="" className="w-full h-full object-cover" onError={animatedImage ? () => setAnimationFailed(true) : undefined} />
+    </picture>
+  );
+}
 
 function SnapPreview({ onShowMore }: { onShowMore: () => void }) {
   return (
@@ -393,7 +407,7 @@ export default function App() {
                                   className="w-full h-full object-cover"
                                 />
                               ) : (
-                                <img src={project.image} alt="" className="w-full h-full object-cover" />
+                                <ProjectImage image={project.image} animatedImage={project.animatedImage} />
                               )}
                             </div>
                             <div className="flex-1 min-w-0 flex flex-col">
@@ -580,7 +594,7 @@ export default function App() {
                             className="w-full h-full object-cover"
                           />
                         ) : (
-                          <img src={project.image} alt="" className="w-full h-full object-cover" />
+                          <ProjectImage image={project.image} animatedImage={project.animatedImage} />
                         )}
                       </div>
                       <div className="flex-1 min-w-0 flex flex-col">
